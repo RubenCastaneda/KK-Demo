@@ -1,8 +1,8 @@
 import React from 'react';
-import { useCart } from '../context/CartContext';
-import CheckoutForm from '../components/Checkout/CheckoutForm';
-import OrderSummary from '../components/Checkout/OrderSummary';
-import StripeProvider from '../components/Checkout/StripeProvider';
+// import { useCart } from '../context/CartContext'; // Temporarily disabled
+// import CheckoutForm from '../components/Checkout/CheckoutForm'; // Temporarily disabled
+// import OrderSummary from '../components/Checkout/OrderSummary'; // Temporarily disabled
+// import StripeProvider from '../components/Checkout/StripeProvider'; // Temporarily disabled
 import styled from 'styled-components';
 
 const CheckoutContainer = styled.div`
@@ -87,25 +87,17 @@ const ComingSoonSubtext = styled.p`
   }
 `;
 
-const CheckoutGrid = styled.div`
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-
-  @media (max-width: 768px) {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-`;
+// Temporarily disabled styled component for checkout grid
+// const CheckoutGrid = styled.div`...`;
 
 const Checkout: React.FC = () => {
-  const { state } = useCart();
-  const cartItems = state.items;
+  // const { state } = useCart(); // Temporarily disabled
+  // const cartItems = state.items; // Temporarily disabled
 
-  const total = cartItems.reduce(
-    (sum, item) => sum + parseFloat(item.price.replace('$', '')) * item.quantity,
-    0,
-  );
+  // const total = cartItems.reduce( // Temporarily disabled
+  //   (sum, item) => sum + parseFloat(item.price.replace('$', '')) * item.quantity,
+  //   0,
+  // );
 
   // Show coming soon message regardless of cart state
   return (

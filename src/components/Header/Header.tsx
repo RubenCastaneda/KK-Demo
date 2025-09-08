@@ -5,7 +5,7 @@ import { useCart } from '../../context/CartContext';
 
 const Header: React.FC = () => {
   const { state } = useCart();
-  const count = state.items.reduce((s, i) => s + i.quantity, 0);
+  // const count = state.items.reduce((s, i) => s + i.quantity, 0); // Temporarily disabled
   return (
     <S.Wrapper>
       <div

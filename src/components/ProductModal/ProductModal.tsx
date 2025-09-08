@@ -165,7 +165,7 @@ const DetailText = styled.p`
 `;
 
 const ProductModal: React.FC<ModalProps> = ({ product, onClose, isOpen }) => {
-  const { dispatch } = useCart();
+  // const { dispatch } = useCart(); // Temporarily disabled
 
   // Disable body scroll when modal is open
   React.useEffect(() => {

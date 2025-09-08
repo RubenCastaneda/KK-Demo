@@ -1,7 +1,7 @@
 import React from 'react';
 import * as S from './Header.styles';
 import { Link } from 'react-router-dom';
-import { useCart } from '../../context/CartContext';
+// import { useCart } from '../../context/CartContext'; // Temporarily disabled
 
 const Header: React.FC = () => {
   // const { state } = useCart(); // Temporarily disabled

@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Link } from 'react-router-dom';
-import { useCart } from '../context/CartContext';
+// import { Link } from 'react-router-dom'; // Temporarily disabled
+// import { useCart } from '../context/CartContext'; // Temporarily disabled
 
 const Cart: React.FC = () => {
   // const { state, dispatch } = useCart(); // Temporarily disabled

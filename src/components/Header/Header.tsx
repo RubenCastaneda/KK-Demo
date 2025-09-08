@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { useCart } from '../../context/CartContext';
 
 const Header: React.FC = () => {
-  const { state } = useCart();
+  // const { state } = useCart(); // Temporarily disabled
   // const count = state.items.reduce((s, i) => s + i.quantity, 0); // Temporarily disabled
   return (
     <S.Wrapper>

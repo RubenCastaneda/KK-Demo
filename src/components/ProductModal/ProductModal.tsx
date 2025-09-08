@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import styled from 'styled-components';
-import { useCart } from '../../context/CartContext';
+// import { useCart } from '../../context/CartContext'; // Temporarily disabled
 
 export interface Product {
   id: number;
